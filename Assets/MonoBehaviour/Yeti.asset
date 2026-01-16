@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Yeti
+  m_EditorClassIdentifier:
+  id: 104
+  icon: {fileID: 21300000, guid: 977e39fd64f559144bb9d7dbe3b4e609, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: dc8297f6c145a554ab6502ad58115987, type: 2}
+  - {fileID: 11400000, guid: 24bc34d176be56442a2a380c3fba850b, type: 2}
+  - {fileID: 11400000, guid: ea87330c99c6ddd498d03f2a4c2a5462, type: 2}
+  - {fileID: 11400000, guid: a01387919b879ea4f9b32cab0eae10a5, type: 2}
+  category: 11
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1240424856065620, guid: 4ffe90bb7a3b51548ba42b24d90155e1, type: 2}
+  shopPacks:
+  - level: 16
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 800
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 5
+    Parent: {fileID: 11400000, guid: fd78f1394f4eb12459866288816f0b09, type: 2}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 26
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 2300
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 10
+    Parent: {fileID: 11400000, guid: fd78f1394f4eb12459866288816f0b09, type: 2}
+    minParentCount: 2
+    PopulationRequired: 0
+  - level: 42
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 3800
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 15
+    Parent: {fileID: 11400000, guid: fd78f1394f4eb12459866288816f0b09, type: 2}
+    minParentCount: 3
+    PopulationRequired: 0

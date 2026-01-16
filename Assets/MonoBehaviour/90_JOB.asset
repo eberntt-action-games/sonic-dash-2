@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: addfbf31740d82dd069dbcdce58d3ff0, type: 3}
+  m_Name: 90_JOB
+  m_EditorClassIdentifier:
+  owner: {fileID: 11400000, guid: ae088c8e52f200a49bda9c1e28451787, type: 2}
+  data: {fileID: 11400000, guid: a75b539ab4c777e458aba07e1511fa01, type: 2}
+  gotUniqueSettings: 0
+  categoryKey: Factory
+  CraftType: 1
+  RecipeList:
+  - Item:
+      data: {fileID: 11400000, guid: e29ddfc74ce7347408099df8da16ec0b, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Components:
+    - data: {fileID: 11400000, guid: fa9afcbaa8904814cb2357023fd00535, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    - data: {fileID: 11400000, guid: c67754b3e5d81754cbe40c3a76568b14, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: 9b145d1b7655a3842a1035a06a196f25, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Time: 5400
+    Level: 21
+    useDefault: 0
+  - Item:
+      data: {fileID: 11400000, guid: 2d81c62d73bb0724cb06f4f2a7e30ab8, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Components:
+    - data: {fileID: 11400000, guid: dd22e278fdf509745953604688403100, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: bcf1ca6e512900a429c7a4671bc0dc8f, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: 62a965d5e9b08d341b0ec1c94bcce29e, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Time: 10800
+    Level: 23
+    useDefault: 0
+  - Item:
+      data: {fileID: 11400000, guid: ddd94540e84d6864f8b91fc55bc5ce4a, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Components:
+    - data: {fileID: 11400000, guid: 7efe4df32ec57254ca4ed61202c334a8, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    - data: {fileID: 11400000, guid: bcbaebcdfec4b894fbe1225f5cc032f2, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: cacb6cbd87606ed43bd5af5a5902452a, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Time: 3600
+    Level: 23
+    useDefault: 0
+  - Item:
+      data: {fileID: 11400000, guid: 45fff37f57977e64f9716bc51972788f, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Components:
+    - data: {fileID: 11400000, guid: 4d513300caa60794980226221a72d145, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: 2f7c623ec95102044a5001885da1ec9e, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: e779dd87c0e77ff438e273e1a9269381, type: 2}
+      Count:
+        Value: 4
+        cnt1: 1
+    Time: 14400
+    Level: 24
+    useDefault: 0
+  - Item:
+      data: {fileID: 11400000, guid: faa7bf63d1f0e5c4dacb3461ac5446d8, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    Components:
+    - data: {fileID: 11400000, guid: c67754b3e5d81754cbe40c3a76568b14, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: 3204bf60aab6add409f546422ff593c2, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    - data: {fileID: 11400000, guid: 0476cd14dd090ab4fa262ce2e9428d0c, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    Time: 9000
+    Level: 43
+    useDefault: 0
+  SlotPrice:
+    formula: 3 + i * 3
+    SavedArguments: []
+  UseBonusTime: 0
+  BonusTime: 0
+  Bonus:
+    data: {fileID: 0}
+    Count:
+      Value: 0
+      cnt1: 1
+  CustomCollector: {fileID: 21300000, guid: 3e24729f7caf7ed45ab66e221bd98ebc, type: 2}
+  queueSlotsBasic: 2
+  queueSlotsMax: 9

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: FeedMill
+  m_EditorClassIdentifier:
+  id: 82
+  icon: {fileID: 21300000, guid: 29eb2c589bc30b54b94f2bf15d76ec69, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 98824b7a25a88e84d8b848735889ad94, type: 2}
+  - {fileID: 11400000, guid: 59fcedc34dfebe94da3a04d0e6fe1836, type: 2}
+  - {fileID: 11400000, guid: 2f6f881932689554ea761ac5358a4507, type: 2}
+  - {fileID: 11400000, guid: 2638d952a6a61114383645d693a1bb5b, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1994932716496360, guid: 1b58a35475e06cb4aaf303f607d7a6ec, type: 2}
+  shopPacks:
+  - level: 3
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 5
+    expOnBuild: 4
+    time: 20
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 12
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 3200
+    expOnBuild: 4
+    time: 40
+    maxSelfCount: 2
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 45
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 75000
+    expOnBuild: 4
+    time: 40
+    maxSelfCount: 3
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

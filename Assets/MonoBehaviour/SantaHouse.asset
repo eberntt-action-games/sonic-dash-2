@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: SantaHouse
+  m_EditorClassIdentifier:
+  id: 41
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: fd99c2c1ab72f4046aa6f0159d96d614, type: 2}
+  - {fileID: 11400000, guid: 912b61da86a86ed40af9359d46398140, type: 2}
+  - {fileID: 11400000, guid: 1a5b3e89d3803b24ab991c8b00816ba6, type: 2}
+  category: 0
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityLocked, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1800446979508858, guid: cd97408f4ac465848bcd7c47e341c2cd, type: 2}
+  shopPacks: []

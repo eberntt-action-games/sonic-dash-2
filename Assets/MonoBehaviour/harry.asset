@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af66df71c450352d01e3e7f4ad589c4a, type: 3}
+  m_Name: harry
+  m_EditorClassIdentifier:
+  id: 11
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: 44c870f313bbc4b4f8236f91411ba154, type: 2}
+  isChanged: 1
+  settingsList: []
+  RequestList:
+    CheckItemLevels: 1
+    CheckProduceable: 0
+    SourceList: []
+  RewardList:
+    CheckItemLevels: 0
+    CheckProduceable: 0
+    SourceList: []
+  PremadeQuests: []
+  PremadeQuestMaxID: -1
+  Arguments: []
+  category: 1

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: tree_6
+  m_EditorClassIdentifier:
+  id: 7
+  icon: {fileID: 21300000, guid: 4d409fb0b869c6247a706f89e4018fc4, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 0b9c1e2308da0f44bbd1f4428ae070dd, type: 2}
+  - {fileID: 11400000, guid: 6d44b266d3cc5484898df1d7ae154916, type: 2}
+  - {fileID: 11400000, guid: 5f103500a8fed7946b7a6212f11a3ec3, type: 2}
+  category: 5
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: Foranj.SDK.Entities.EntityGarbage, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1814083358878793, guid: a0fb236dd32b0ce4b9c49dcfac7aaeac, type: 2}
+  shopPacks: []

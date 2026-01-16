@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: podlozhka_17
+  m_Rect:
+    serializedVersion: 2
+    x: 2690
+    y: 3663.5
+    width: 94
+    height: 46
+  m_Offset: {x: -0.25000137, y: -0.62500054}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 25
+  m_Pivot: {x: 0.4973404, y: 0.48641303}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: e715fff381714d04fb65727ef9e0b3b4, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 84
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 25
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1800150017001000170015000e001000150016000e0015000f0010000e00140013000700120007001300060007001200110005000c0004000c00050002000c00040000000c00020010000c0000000f000c0010000e000c000f000d000c000e000a000c000d000b000c000a0009000b000a00070009000a00080009000700060009000800080007000600050003000400010004000300020004000100030000000100020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 25
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 500
+      _typelessdata: ae47e1bfa4703d3f0000000000000000000000001f85ebbf1f85eb3e000000000000000000000000ae47e1bf5c8fc23e000000000000000000000000d7a3f0bf1f85eb3e000000000000000000000000ae47e1bfb81e853e000000000000000000000000d7a3f0bfae47613e000000000000000000000000d7a3f03f3333333f0000000000000000000000006666e63fa4703d3f0000000000000000000000001f85eb3f3333333f000000000000000000000000d7a3f03f295c0fbe0000000000000000000000009a99993fd7a3703f000000000000000000000000cdcccc3e666666bf000000000000000000000000cdccccbe666666bf000000000000000000000000ae4761bfd7a3703f0000000000000000000000000ad7a3bff6285c3f000000000000000000000000c3f5a8bf85eb513f0000000000000000000000003333b3bf85eb513f000000000000000000000000d7a3f0bf9a9999be000000000000000000000000d7a3f03fd7a3703f000000000000000000000000ae47e13f6666663f000000000000000000000000ae47e13f14ae473f00000000000000000000000052b89ebfd7a3703f00000000000000000000000052b89ebf6666663f0000000000000000000000005c8fc2bf85eb513f00000000000000000000000014aec7bfd7a3703f000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 2690
+      y: 3663.5
+      width: 94
+      height: 46
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 2594.25, y: 3663.125}
+    settingsRaw: 65
+    uvTransform: {x: 25, y: 2737, z: 25, w: 3686}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 2
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      m_CurrentChannels: 0
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape:
+  - - {x: 1.88, y: 0.14}
+    - {x: 1.1999999, y: 0.5}
+    - {x: 0.35999998, y: 0.94}
+    - {x: -0.04, y: 0.94}
+    - {x: -0.48, y: 0.85999995}
+    - {x: -1.5999999, y: 0.29999998}
+    - {x: -1.88, y: 0.099999994}
+    - {x: -1.88, y: -0.099999994}
+    - {x: -0.32, y: -0.9}
+    - {x: 0.19999999, y: -0.9}
+    - {x: 1.12, y: -0.38}
+    - {x: 1.8, y: -0.14}
+    - {x: 1.88, y: -0.02}

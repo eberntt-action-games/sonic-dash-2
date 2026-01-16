@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: electric_tree
+  m_EditorClassIdentifier:
+  id: 66
+  icon: {fileID: 21300000, guid: e27d0e984b505164e98d164293735d57, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 2f314825be994ac4a9b4a4094f29146c, type: 2}
+  - {fileID: 11400000, guid: 70617af383778984fa9e9100f0232c7d, type: 2}
+  - {fileID: 11400000, guid: 9e1ed6dcc75298c41b2ab5f333bd9037, type: 2}
+  - {fileID: 11400000, guid: b3fb15ad012fa4549964718bf47f4568, type: 2}
+  category: 12
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1306949990559702, guid: 6a09d219ffb39d343859939d42d822d6, type: 2}
+  shopPacks:
+  - level: 22
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 410
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

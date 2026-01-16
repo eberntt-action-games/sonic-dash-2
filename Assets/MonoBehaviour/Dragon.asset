@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Dragon
+  m_EditorClassIdentifier:
+  id: 102
+  icon: {fileID: 21300000, guid: f87855b50a17f034382841f9d22d9fc4, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 7faeaccf487e6f64498121eaedfefc71, type: 2}
+  - {fileID: 11400000, guid: efcd962ab2a9a1e4695d0130aa0888d3, type: 2}
+  - {fileID: 11400000, guid: 7df18b3750bfd2f4f8e21a243596accf, type: 2}
+  - {fileID: 11400000, guid: fa0196101a69ad749a2d43ed877a03c0, type: 2}
+  category: 11
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1997258478850316, guid: 4e2f7606beddc8140a6b27170eb7c780, type: 2}
+  shopPacks:
+  - level: 6
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 50
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 5
+    Parent: {fileID: 11400000, guid: 7bf9acbdfab74db419ccbf467ea7c569, type: 2}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 15
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 600
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 10
+    Parent: {fileID: 11400000, guid: 7bf9acbdfab74db419ccbf467ea7c569, type: 2}
+    minParentCount: 2
+    PopulationRequired: 0
+  - level: 27
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 1150
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 15
+    Parent: {fileID: 11400000, guid: 7bf9acbdfab74db419ccbf467ea7c569, type: 2}
+    minParentCount: 3
+    PopulationRequired: 0

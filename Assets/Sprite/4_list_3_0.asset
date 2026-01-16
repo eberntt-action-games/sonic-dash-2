@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: 4_list_3_0
+  m_Rect:
+    serializedVersion: 2
+    x: 3035
+    y: 1801
+    width: 123
+    height: 86
+  m_Offset: {x: -8.784427, y: -22.554604}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: 0.4285819, y: 0.23773716}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: e715fff381714d04fb65727ef9e0b3b4, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 21
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 9
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 080007000500060005000700040005000600010005000400030001000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 9
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 180
+      _typelessdata: 7c68083fc923203f0000000000000000000000009aed333f615c51be0000000000000000000000009aed333fe684293e0000000000000000000000007cbce23eddd1273f00000000000000000000000065beb1beddd1273f0000000000000000000000004639c6be615c51be000000000000000000000000516404bf58e6153f000000000000000000000000adf306bffc56133f000000000000000000000000adf306bf2e291ebe000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 3035
+      y: 1801
+      width: 123
+      height: 86
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 3025.2156, y: 1777.4454}
+    settingsRaw: 65
+    uvTransform: {x: 100, y: 3087.7156, z: 100, w: 1821.4454}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 2
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      m_CurrentChannels: 0
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape:
+  - - {x: 0.54284424, y: 0.25554603}
+    - {x: 0.5528443, y: 0.37554604}
+    - {x: 0.5028443, y: 0.495546}
+    - {x: 0.27284428, y: 0.525546}
+    - {x: 0.15284428, y: 0.42554602}
+    - {x: 0.022844275, y: 0.585546}
+    - {x: -0.06715572, y: 0.655546}
+    - {x: -0.23715572, y: 0.655546}
+    - {x: -0.28715572, y: 0.545546}
+    - {x: -0.43715572, y: 0.50554603}
+    - {x: -0.5271557, y: 0.37554604}
+    - {x: -0.5271557, y: 0.19554603}
+    - {x: -0.49715573, y: 0.12554604}
+    - {x: -0.2971557, y: 0.105546035}
+    - {x: -0.15715572, y: 0.16554603}
+    - {x: -0.08715572, y: -0.024453964}
+    - {x: 0.0028442764, y: -0.13445397}
+    - {x: 0.042844277, y: -0.13445397}
+    - {x: 0.31284428, y: 0.025546035}
+    - {x: 0.42284426, y: -0.13445397}
+    - {x: 0.52284425, y: -0.20445396}
+    - {x: 0.6428442, y: -0.20445396}
+    - {x: 0.7028442, y: -0.13445397}
+    - {x: 0.7028442, y: 0.065546036}
+    - {x: 0.67284423, y: 0.16554603}

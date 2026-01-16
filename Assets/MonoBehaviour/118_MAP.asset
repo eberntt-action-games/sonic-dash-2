@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e24fb4e218f5cc18bcd6367ec7205384, type: 3}
+  m_Name: 118_MAP
+  m_EditorClassIdentifier:
+  owner: {fileID: 11400000, guid: 16ce2f035df5e31438628887077d9910, type: 2}
+  data: {fileID: 11400000, guid: 2a53aeb4a66b2664ca8c361388211e70, type: 2}
+  gotUniqueSettings: 0
+  categoryKey: House
+  ObjectType: 0
+  AreaMethod: 0
+  UseSafety: 1
+  Storeable: 0
+  Size: {x: 2, y: 2, z: 2}
+  tentHeight: 0
+  IsUsedTentHeight: 0
+  SpecifyEntrance: 1
+  Foundation: {fileID: 0}
+  EditModeIcon: {fileID: 0}
+  EntrancePosition: {x: 0.018310547, y: 0, z: 0.2775879}
+  PreEntrancePosition: {x: 0.5, y: 0, z: 1.5}

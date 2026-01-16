@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: MagicFactory
+  m_EditorClassIdentifier:
+  id: 83
+  icon: {fileID: 21300000, guid: b1c7e1da3bd19c847826297774b07efd, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 355140f14a49d8c46b9c31e3f049a2ed, type: 2}
+  - {fileID: 11400000, guid: 0a7c5b3c2cfa0b845b38149137ff8830, type: 2}
+  - {fileID: 11400000, guid: 74e2cd439e0671547bc250635e68b9d2, type: 2}
+  - {fileID: 11400000, guid: 229970386c630e34c8b219d648bac098, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1823254025375407, guid: 263d919fb595fce43b64b742a5597f19, type: 2}
+  shopPacks:
+  - level: 6
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 50
+    expOnBuild: 8
+    time: 7200
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 37
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 59000
+    expOnBuild: 24
+    time: 129600
+    maxSelfCount: 2
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

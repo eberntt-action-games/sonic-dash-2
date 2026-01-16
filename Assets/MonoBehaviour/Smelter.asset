@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Smelter
+  m_EditorClassIdentifier:
+  id: 92
+  icon: {fileID: 21300000, guid: ae4170a4c6ee69c458d85db6d7d921b9, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: d5486ff242abb884fb10be9d2e825bdc, type: 2}
+  - {fileID: 11400000, guid: 23b16dbdf1bc65a4d83aff51643497c7, type: 2}
+  - {fileID: 11400000, guid: 6c05e495c0ab0294e8ce3318b00362e4, type: 2}
+  - {fileID: 11400000, guid: 961880e880bde744c94d4e554877594f, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1063562238476632, guid: 2ce12c539e5f60b49860064e29476673, type: 2}
+  shopPacks:
+  - level: 24
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 12500
+    expOnBuild: 21
+    time: 28800
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 0
+    PopulationRequired: 0
+  - level: 24
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 22000
+    expOnBuild: 21
+    time: 28800
+    maxSelfCount: 2
+    Parent: {fileID: 0}
+    minParentCount: 0
+    PopulationRequired: 0
+  - level: 24
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 31500
+    expOnBuild: 21
+    time: 28800
+    maxSelfCount: 3
+    Parent: {fileID: 0}
+    minParentCount: 0
+    PopulationRequired: 0
+  - level: 24
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 41000
+    expOnBuild: 21
+    time: 28800
+    maxSelfCount: 4
+    Parent: {fileID: 0}
+    minParentCount: 0
+    PopulationRequired: 0
+  - level: 24
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 50500
+    expOnBuild: 21
+    time: 28800
+    maxSelfCount: 5
+    Parent: {fileID: 0}
+    minParentCount: 0
+    PopulationRequired: 0

@@ -1,0 +1,361 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 124d54f54c26dd5ad46e02d5a2b35d04, type: 3}
+  m_Name: tasks
+  m_EditorClassIdentifier:
+  sortedEntries:
+  - {fileID: 11400000, guid: c4b08475e4c122d46b82d4fe3a12a96a, type: 2}
+  - {fileID: 0}
+  - {fileID: 11400000, guid: 53f5c33113772e24e9b784421efabcf0, type: 2}
+  - {fileID: 11400000, guid: a6c52a273d33b384380c17b263e47b77, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 11400000, guid: 0495106389fff8b45a817013aebab0e6, type: 2}
+  - {fileID: 11400000, guid: 9e97d8d77fc45e84e9d70f15d7e30193, type: 2}
+  - {fileID: 11400000, guid: 04b89f80f6b1e7141b407f41a0e09a24, type: 2}
+  - {fileID: 11400000, guid: 589680575fd88cb4a8a3b79e631f10c0, type: 2}
+  - {fileID: 11400000, guid: c144013f447201c4a8a3f1b5b2549709, type: 2}
+  - {fileID: 11400000, guid: 1e3e2e127288c894bb270e60d6e44766, type: 2}
+  entries:
+  - {fileID: 11400000, guid: c4b08475e4c122d46b82d4fe3a12a96a, type: 2}
+  - {fileID: 11400000, guid: 53f5c33113772e24e9b784421efabcf0, type: 2}
+  - {fileID: 11400000, guid: a6c52a273d33b384380c17b263e47b77, type: 2}
+  - {fileID: 11400000, guid: 0495106389fff8b45a817013aebab0e6, type: 2}
+  - {fileID: 11400000, guid: 9e97d8d77fc45e84e9d70f15d7e30193, type: 2}
+  - {fileID: 11400000, guid: 04b89f80f6b1e7141b407f41a0e09a24, type: 2}
+  - {fileID: 11400000, guid: 589680575fd88cb4a8a3b79e631f10c0, type: 2}
+  - {fileID: 11400000, guid: c144013f447201c4a8a3f1b5b2549709, type: 2}
+  - {fileID: 11400000, guid: 1e3e2e127288c894bb270e60d6e44766, type: 2}
+  _components: {fileID: 11400000, guid: cdb2a333c83ff3848a445c9652b91052, type: 2}
+  _maxID: 15
+  Settings:
+  - Category: 0
+    TaskPrice:
+      formula: 1 + (R*2+L^1.3)
+      SavedArguments: []
+    TaskSize:
+      formula: 100
+      SavedArguments: []
+    TaskPositionsMax:
+      formula: 1
+      SavedArguments: []
+    TaskItemCount:
+      formula: min(PF * S / (SF * P), MAX)
+      SavedArguments:
+      - Key: MAX
+        Value: 10
+    TaskPositionPrice:
+      formula:
+      SavedArguments: []
+    TaskWeightFormula:
+      formula:
+      SavedArguments: []
+    CurrencyRewards: []
+    ItemDropProbability:
+      formula: 0.25 + R * 0.25
+      SavedArguments: []
+    RewardSize:
+      formula: 3
+      SavedArguments: []
+    RewardPositionsMax:
+      formula: round(1 + R * 0.8)
+      SavedArguments: []
+    RewardItemCount:
+      formula: rnd(M*0.5, M)
+      SavedArguments:
+      - Key: M
+        Value: 1
+    RewardPositionPrice:
+      formula:
+      SavedArguments: []
+    RewardWeightFormula:
+      formula:
+      SavedArguments: []
+  - Category: 1
+    TaskPrice:
+      formula: rnd (L,L*3)
+      SavedArguments: []
+    TaskSize:
+      formula: 1
+      SavedArguments: []
+    TaskPositionsMax:
+      formula: 2
+      SavedArguments: []
+    TaskItemCount:
+      formula: PF * S / (SF * P)
+      SavedArguments: []
+    TaskPositionPrice:
+      formula:
+      SavedArguments: []
+    TaskWeightFormula:
+      formula:
+      SavedArguments: []
+    CurrencyRewards:
+    - Type: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+      PriceFormula:
+        formula: P * C * 0.75 /1.5
+        SavedArguments: []
+      Visibility: 1
+    - Type: {fileID: 11400000, guid: 57387fa415d2f3242ac78f2932b9a9cc, type: 2}
+      PriceFormula:
+        formula: E * C * rnd (3,6) /2
+        SavedArguments: []
+      Visibility: 1
+    ItemDropProbability:
+      formula: 1
+      SavedArguments: []
+    RewardSize:
+      formula: 2 + R * 2
+      SavedArguments: []
+    RewardPositionsMax:
+      formula: 1 + R
+      SavedArguments: []
+    RewardItemCount:
+      formula: count + R * randAdd
+      SavedArguments:
+      - Key: count
+        Value: 1
+      - Key: randAdd
+        Value: 2
+    RewardPositionPrice:
+      formula:
+      SavedArguments: []
+    RewardWeightFormula:
+      formula:
+      SavedArguments: []
+  - Category: 2
+    TaskPrice:
+      formula: rnd (L*5,L*20)
+      SavedArguments: []
+    TaskSize:
+      formula: 100
+      SavedArguments: []
+    TaskPositionsMax:
+      formula: rnd(1, min(1+floor(L/5), 6))
+      SavedArguments: []
+    TaskItemCount:
+      formula: min(((PF*S)/(SF*P)),L)
+      SavedArguments: []
+    TaskPositionPrice:
+      formula:
+      SavedArguments: []
+    TaskWeightFormula:
+      formula:
+      SavedArguments: []
+    CurrencyRewards:
+    - Type: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+      PriceFormula:
+        formula: P * C / 1.5
+        SavedArguments: []
+      Visibility: 1
+    - Type: {fileID: 11400000, guid: 57387fa415d2f3242ac78f2932b9a9cc, type: 2}
+      PriceFormula:
+        formula: E * C * rnd (5,10) / 2
+        SavedArguments: []
+      Visibility: 1
+    ItemDropProbability:
+      formula: 1
+      SavedArguments: []
+    RewardSize:
+      formula: 2 + R * 2
+      SavedArguments: []
+    RewardPositionsMax:
+      formula: 1 + R
+      SavedArguments: []
+    RewardItemCount:
+      formula: count + R * randAdd
+      SavedArguments:
+      - Key: count
+        Value: 1
+      - Key: randAdd
+        Value: 0
+    RewardPositionPrice:
+      formula:
+      SavedArguments: []
+    RewardWeightFormula:
+      formula:
+      SavedArguments: []
+  - Category: 3
+    TaskPrice:
+      formula: rnd (L*3,L*7)
+      SavedArguments: []
+    TaskSize:
+      formula: 1 + 0.25*(L^0.5)
+      SavedArguments: []
+    TaskPositionsMax:
+      formula: 1
+      SavedArguments: []
+    TaskItemCount:
+      formula: PF * S / (SF * P)
+      SavedArguments: []
+    TaskPositionPrice:
+      formula:
+      SavedArguments: []
+    TaskWeightFormula:
+      formula:
+      SavedArguments: []
+    CurrencyRewards:
+    - Type: {fileID: 11400000, guid: 57387fa415d2f3242ac78f2932b9a9cc, type: 2}
+      PriceFormula:
+        formula: E * C /2
+        SavedArguments: []
+      Visibility: 2
+    - Type: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+      PriceFormula:
+        formula: P * C * 0.5 /2
+        SavedArguments: []
+      Visibility: 2
+    ItemDropProbability:
+      formula: 1
+      SavedArguments: []
+    RewardSize:
+      formula: 2 + R * 2
+      SavedArguments: []
+    RewardPositionsMax:
+      formula: 1
+      SavedArguments: []
+    RewardItemCount:
+      formula: 1
+      SavedArguments: []
+    RewardPositionPrice:
+      formula:
+      SavedArguments: []
+    RewardWeightFormula:
+      formula:
+      SavedArguments: []
+  - Category: 4
+    TaskPrice:
+      formula: rnd (L*3,L*7)
+      SavedArguments: []
+    TaskSize:
+      formula: 1 + 0.25*(L^0.5)
+      SavedArguments: []
+    TaskPositionsMax:
+      formula: 1
+      SavedArguments: []
+    TaskItemCount:
+      formula: PF * S / (SF * P)
+      SavedArguments: []
+    TaskPositionPrice:
+      formula:
+      SavedArguments: []
+    TaskWeightFormula:
+      formula:
+      SavedArguments: []
+    CurrencyRewards:
+    - Type: {fileID: 11400000, guid: 57387fa415d2f3242ac78f2932b9a9cc, type: 2}
+      PriceFormula:
+        formula: E * C /2
+        SavedArguments: []
+      Visibility: 2
+    - Type: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+      PriceFormula:
+        formula: P * C * 0.5 /2
+        SavedArguments: []
+      Visibility: 2
+    ItemDropProbability:
+      formula: 1
+      SavedArguments: []
+    RewardSize:
+      formula: 6
+      SavedArguments: []
+    RewardPositionsMax:
+      formula: 6
+      SavedArguments: []
+    RewardItemCount:
+      formula: 1
+      SavedArguments: []
+    RewardPositionPrice:
+      formula:
+      SavedArguments: []
+    RewardWeightFormula:
+      formula:
+      SavedArguments: []
+  - Category: 5
+    TaskPrice:
+      formula: rnd (L*0.5,L*2)
+      SavedArguments: []
+    TaskSize:
+      formula: 1
+      SavedArguments: []
+    TaskPositionsMax:
+      formula: 1
+      SavedArguments: []
+    TaskItemCount:
+      formula: 1
+      SavedArguments: []
+    TaskPositionPrice:
+      formula:
+      SavedArguments: []
+    TaskWeightFormula:
+      formula:
+      SavedArguments: []
+    CurrencyRewards: []
+    ItemDropProbability:
+      formula: 1
+      SavedArguments: []
+    RewardSize:
+      formula: 1
+      SavedArguments: []
+    RewardPositionsMax:
+      formula: 1
+      SavedArguments: []
+    RewardItemCount:
+      formula: 1
+      SavedArguments: []
+    RewardPositionPrice:
+      formula:
+      SavedArguments: []
+    RewardWeightFormula:
+      formula:
+      SavedArguments: []
+  - Category: 6
+    TaskPrice:
+      formula: 50 + 25*(R*3+L^1.3)
+      SavedArguments: []
+    TaskSize:
+      formula: 3 + 0.5*(L^0.5)
+      SavedArguments: []
+    TaskPositionsMax:
+      formula: 4
+      SavedArguments: []
+    TaskItemCount:
+      formula: PF * S / (SF * P)
+      SavedArguments: []
+    TaskPositionPrice:
+      formula:
+      SavedArguments: []
+    TaskWeightFormula:
+      formula:
+      SavedArguments: []
+    CurrencyRewards: []
+    ItemDropProbability:
+      formula: 0.25 + R*0.25
+      SavedArguments: []
+    RewardSize:
+      formula: 2 + R * 2
+      SavedArguments: []
+    RewardPositionsMax:
+      formula: 1
+      SavedArguments: []
+    RewardItemCount:
+      formula: 1
+      SavedArguments: []
+    RewardPositionPrice:
+      formula:
+      SavedArguments: []
+    RewardWeightFormula:
+      formula:
+      SavedArguments: []

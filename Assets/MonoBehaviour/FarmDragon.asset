@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: FarmDragon
+  m_EditorClassIdentifier:
+  id: 101
+  icon: {fileID: 21300000, guid: 5980b8a2b9d5d32419490bab2c758bda, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 230962eeb3ce9944fb16882c42e2ccb4, type: 2}
+  - {fileID: 11400000, guid: 86e7ae0ec27d24a4795405df28377478, type: 2}
+  - {fileID: 11400000, guid: 51574adcd28839c4cb7fe521dab3e535, type: 2}
+  category: 10
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1267043420791857, guid: ddc5398630bd4d648a190f5e951e74c8, type: 2}
+  shopPacks:
+  - level: 6
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 20
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 15
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 20
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 2
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 27
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 20
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 3
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

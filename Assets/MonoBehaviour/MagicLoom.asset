@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: MagicLoom
+  m_EditorClassIdentifier:
+  id: 88
+  icon: {fileID: 21300000, guid: 4acaa557a499db84493f20554b4f9f71, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 73ac0579bc1b8054789b77a68649201f, type: 2}
+  - {fileID: 11400000, guid: b7722d564bbeaf4458cadd1c2a5d1129, type: 2}
+  - {fileID: 11400000, guid: e3655dfeca6a7b64494b3298ad1532c5, type: 2}
+  - {fileID: 11400000, guid: 02f56dd494b10cd40a113dcb18108e6c, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1918311805415770, guid: 1eba6479323177c4a8d58d18b02f5a3b, type: 2}
+  shopPacks:
+  - level: 17
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 3200
+    expOnBuild: 24
+    time: 86400
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 0
+    PopulationRequired: 0

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: decor_table
+  m_EditorClassIdentifier:
+  id: 145
+  icon: {fileID: 21300000, guid: e6c41179967e9b247b7711fbc35a5b8f, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 2762b6109e477f24b95f24f9bd9c5b67, type: 2}
+  category: 8
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1994100472782585, guid: b4c8b4ab97c083041ba6ef33780501f9, type: 2}
+  shopPacks:
+  - level: 18
+    _itemType: {fileID: 11400000, guid: 674c0a0430f440348a5819c29ba9c2d6, type: 2}
+    FinalizePrice: []
+    price: 18
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

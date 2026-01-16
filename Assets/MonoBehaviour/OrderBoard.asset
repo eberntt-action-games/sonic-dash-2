@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: OrderBoard
+  m_EditorClassIdentifier:
+  id: 44
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 7dd3a16f2cbbfa945918f002e20d0fb7, type: 2}
+  - {fileID: 11400000, guid: 846dd064c39e37f42b2f27c33f011867, type: 2}
+  - {fileID: 11400000, guid: b69ae6f948716374f8f31282d8089e02, type: 2}
+  category: 0
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityBoard, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1602688102178856, guid: 0bd480e00f114664d934f2dd4cbab15b, type: 2}
+  shopPacks: []

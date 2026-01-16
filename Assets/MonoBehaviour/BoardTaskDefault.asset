@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af66df71c450352d01e3e7f4ad589c4a, type: 3}
+  m_Name: BoardTaskDefault
+  m_EditorClassIdentifier:
+  id: 0
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: 44c870f313bbc4b4f8236f91411ba154, type: 2}
+  isChanged: 1
+  settingsList: []
+  RequestList:
+    CheckItemLevels: 1
+    CheckProduceable: 0
+    SourceList:
+    - Weight: 1
+      MaxCount: 6
+      Arguments: []
+      WeightLeft: 0
+      WeightRight: 2
+      Items:
+      - Item: {fileID: 0}
+        TagMask: 2
+      - Item: {fileID: 0}
+        TagMask: 4
+      - Item: {fileID: 0}
+        TagMask: 1
+      - Item: {fileID: 0}
+        TagMask: 128
+      - Item: {fileID: 0}
+        TagMask: 2048
+      Size: 1
+      Visibility: 1
+  RewardList:
+    CheckItemLevels: 0
+    CheckProduceable: 0
+    SourceList: []
+  PremadeQuests:
+  - type: 2
+    questGiver: 3
+    tasks:
+    - type: 2
+      itemID: 260
+      itemCount: 2
+    rewards:
+    - type: 1
+      visibility: 1
+      itemID: 0
+      itemCount: 16
+    - type: 1
+      visibility: 1
+      itemID: 2
+      itemCount: 14
+    IsSkipable: 0
+    IsBuyable: 1
+    OwnerID: 0
+    ID: 13
+    state: 2
+    levelNeeded: 4
+    previousQuests:
+    RequiredQuests: []
+  - type: 2
+    questGiver: 6
+    tasks:
+    - type: 2
+      itemID: 260
+      itemCount: 1
+    - type: 2
+      itemID: 199
+      itemCount: 4
+    rewards:
+    - type: 1
+      visibility: 1
+      itemID: 0
+      itemCount: 16
+    - type: 1
+      visibility: 1
+      itemID: 2
+      itemCount: 11
+    IsSkipable: 1
+    IsBuyable: 1
+    OwnerID: 0
+    ID: 14
+    state: 2
+    levelNeeded: 4
+    previousQuests:
+    RequiredQuests: []
+  - type: 2
+    questGiver: 1
+    tasks:
+    - type: 2
+      itemID: 200
+      itemCount: 2
+    - type: 2
+      itemID: 199
+      itemCount: 3
+    rewards:
+    - type: 1
+      visibility: 1
+      itemID: 0
+      itemCount: 10
+    - type: 1
+      visibility: 1
+      itemID: 2
+      itemCount: 7
+    IsSkipable: 1
+    IsBuyable: 1
+    OwnerID: 0
+    ID: 15
+    state: 2
+    levelNeeded: 4
+    previousQuests:
+    RequiredQuests: []
+  - type: 2
+    questGiver: 8
+    tasks:
+    - type: 2
+      itemID: 199
+      itemCount: 7
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 0
+      itemCount: 14
+    - type: 1
+      visibility: 0
+      itemID: 2
+      itemCount: 7
+    IsSkipable: 1
+    IsBuyable: 1
+    OwnerID: 0
+    ID: 16
+    state: 2
+    levelNeeded: 4
+    previousQuests:
+    RequiredQuests: []
+  - type: 2
+    questGiver: 2
+    tasks:
+    - type: 2
+      itemID: 259
+      itemCount: 1
+    rewards:
+    - type: 1
+      visibility: 1
+      itemID: 0
+      itemCount: 11
+    - type: 1
+      visibility: 1
+      itemID: 2
+      itemCount: 11
+    IsSkipable: 1
+    IsBuyable: 1
+    OwnerID: 0
+    ID: 17
+    state: 2
+    levelNeeded: 4
+    previousQuests:
+    RequiredQuests: []
+  PremadeQuestMaxID: 20
+  Arguments: []
+  category: 2

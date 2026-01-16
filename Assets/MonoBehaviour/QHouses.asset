@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41011e87d9777786119aabbfd5a1ce98, type: 3}
+  m_Name: QHouses
+  m_EditorClassIdentifier:
+  id: 108
+  icon: {fileID: 21300000, guid: 736b9f0feddbca145923b0d8d3177a68, type: 2}
+  owner: {fileID: 11400000, guid: b3ba2a870fa5e2f4bbf901da8ec214f3, type: 2}
+  isChanged: 1
+  settingsList: []
+  Category: 3
+  Title:
+    tag: House2
+  Description:
+    tag: QCity
+  GiverPrefab: {fileID: 1215717328281159, guid: 4a07f4a9389c8b941b20dedda8ab6a3f, type: 2}
+  Level: 16
+  RequiredQuests: []
+  Reward:
+  - data: {fileID: 11400000, guid: 674c0a0430f440348a5819c29ba9c2d6, type: 2}
+    Count:
+      Value: -28
+      cnt1: 29
+  UsePending: 1
+  LevelBinding: 0
+  holder: {fileID: 1944199928834333, guid: 2095c60a24c5a3c4d8e3bb4783372ef9, type: 2}
+  order: {fileID: 114974059819151061, guid: 2095c60a24c5a3c4d8e3bb4783372ef9, type: 2}

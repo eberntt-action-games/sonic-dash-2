@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: DjinnWizard
+  m_EditorClassIdentifier:
+  id: 90
+  icon: {fileID: 21300000, guid: c5a66c6b0d4f138459d84a0adee936f2, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 4ae20703cca350947a14d2952cf24cd5, type: 2}
+  - {fileID: 11400000, guid: 013a4bf48cd14024d8a31860033734ec, type: 2}
+  - {fileID: 11400000, guid: 67b32b00aa08a574b8f53644189a6c19, type: 2}
+  - {fileID: 11400000, guid: 0b9d299e92e578f44a1ebd97f288637f, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1842449412890888, guid: 6965487a06bee4a4580e9e323a3d671c, type: 2}
+  shopPacks:
+  - level: 21
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 12100
+    expOnBuild: 24
+    time: 86400
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

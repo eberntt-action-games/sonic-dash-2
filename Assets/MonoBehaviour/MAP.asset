@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed1eddfda7299be8f17c9db3ddb47fe6, type: 3}
+  m_Name: MAP
+  m_EditorClassIdentifier:
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  DefaultSettings: {fileID: 0}
+  DefaultSettings_values:
+  - {fileID: 11400000, guid: c42405b526264444985e60ef74a889bd, type: 2}
+  - {fileID: 11400000, guid: 26748dd5171860b44b1fecfdb258d19f, type: 2}
+  - {fileID: 11400000, guid: 51ed686db382b8a46a0581db6b4ed3ec, type: 2}
+  - {fileID: 11400000, guid: d6468c1cce05a8f47bd2d76c722ab934, type: 2}
+  - {fileID: 11400000, guid: 2b7978f69d4813545abd9a959100c276, type: 2}
+  - {fileID: 11400000, guid: ca80fe38ab736b44386752438c574e40, type: 2}
+  - {fileID: 11400000, guid: f0d379a1d58fc154fa67d2db14d09432, type: 2}
+  - {fileID: 11400000, guid: 0f2d379bc5e3e424d95f4e2b05a90cf8, type: 2}
+  - {fileID: 11400000, guid: 3e5285aeceed344448c8ca710383cd60, type: 2}
+  - {fileID: 11400000, guid: 2bf4014c03be5a4418ea84c3985eb613, type: 2}
+  - {fileID: 11400000, guid: f087c7c83766967439417e90ecc9229f, type: 2}
+  - {fileID: 11400000, guid: 2a9cfae7f3321d94bb8a0821652d089e, type: 2}
+  - {fileID: 11400000, guid: 75543b580bdef0e4c9a466795fb6e487, type: 2}
+  - {fileID: 11400000, guid: 84960507685911444b66f2391609ef69, type: 2}
+  - {fileID: 11400000, guid: a4cc782cce552a54b85577a33a9cd53f, type: 2}
+  DefaultSettings_keys:
+  - Customer
+  - None
+  - Clicker
+  - House
+  - Factory
+  - Farm
+  - Road
+  - Garbage
+  - Decoration
+  - Administration
+  - Fence
+  - SpechialFactory
+  - Plant
+  - Animal
+  - Yard

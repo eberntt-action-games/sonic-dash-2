@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af66df71c450352d01e3e7f4ad589c4a, type: 3}
+  m_Name: Mermaid
+  m_EditorClassIdentifier:
+  id: 12
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: 44c870f313bbc4b4f8236f91411ba154, type: 2}
+  isChanged: 1
+  settingsList: []
+  RequestList:
+    CheckItemLevels: 1
+    CheckProduceable: 0
+    SourceList: []
+  RewardList:
+    CheckItemLevels: 0
+    CheckProduceable: 0
+    SourceList: []
+  PremadeQuests:
+  - type: 1
+    questGiver: 0
+    tasks:
+    - type: 2
+      itemID: 200
+      itemCount: 6
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 0
+      itemCount: 20
+    - type: 1
+      visibility: 0
+      itemID: 2
+      itemCount: 10
+    IsSkipable: 0
+    IsBuyable: 0
+    OwnerID: 12
+    ID: 0
+    state: 2
+    levelNeeded: 5
+    previousQuests:
+    RequiredQuests:
+    - {fileID: 11400000, guid: feae831d141bb0849bf3ffb50b047c92, type: 2}
+  - type: 1
+    questGiver: 0
+    tasks:
+    - type: 2
+      itemID: 260
+      itemCount: 3
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 0
+      itemCount: 40
+    - type: 1
+      visibility: 0
+      itemID: 2
+      itemCount: 20
+    IsSkipable: 0
+    IsBuyable: 0
+    OwnerID: 12
+    ID: 1
+    state: 3
+    levelNeeded: 1
+    previousQuests:
+    RequiredQuests:
+    - {fileID: 11400000, guid: feae831d141bb0849bf3ffb50b047c92, type: 2}
+  - type: 1
+    questGiver: 0
+    tasks:
+    - type: 2
+      itemID: 273
+      itemCount: 2
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 0
+      itemCount: 40
+    - type: 1
+      visibility: 0
+      itemID: 2
+      itemCount: 20
+    IsSkipable: 0
+    IsBuyable: 0
+    OwnerID: 12
+    ID: 2
+    state: 3
+    levelNeeded: 1
+    previousQuests:
+    RequiredQuests:
+    - {fileID: 11400000, guid: feae831d141bb0849bf3ffb50b047c92, type: 2}
+  - type: 1
+    questGiver: 0
+    tasks:
+    - type: 2
+      itemID: 262
+      itemCount: 1
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 0
+      itemCount: 40
+    - type: 1
+      visibility: 0
+      itemID: 2
+      itemCount: 20
+    IsSkipable: 0
+    IsBuyable: 0
+    OwnerID: 12
+    ID: 3
+    state: 2
+    levelNeeded: 1
+    previousQuests:
+    RequiredQuests:
+    - {fileID: 11400000, guid: feae831d141bb0849bf3ffb50b047c92, type: 2}
+  PremadeQuestMaxID: 3
+  Arguments: []
+  category: 1

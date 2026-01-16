@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41011e87d9777786119aabbfd5a1ce98, type: 3}
+  m_Name: TutCrops
+  m_EditorClassIdentifier:
+  id: 0
+  icon: {fileID: 21300000, guid: f4aed22a7aaaaa64dbc6b55e28951a66, type: 2}
+  owner: {fileID: 11400000, guid: b3ba2a870fa5e2f4bbf901da8ec214f3, type: 2}
+  isChanged: 1
+  settingsList: []
+  Category: 1
+  Title:
+    tag: tut1
+  Description:
+    tag: tut1Dialog1
+  GiverPrefab: {fileID: 1834018475837123, guid: fed12a12ebeec114fb30bee36608b2ba, type: 2}
+  Level: 1
+  RequiredQuests: []
+  Reward: []
+  UsePending: 0
+  LevelBinding: 1
+  holder: {fileID: 1238854517203596, guid: cd5a0d97db953ff45903c5bb289f9a93, type: 2}
+  order: {fileID: 114778200444877287, guid: cd5a0d97db953ff45903c5bb289f9a93, type: 2}

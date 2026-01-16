@@ -1,0 +1,38 @@
+namespace Foranj.SDK.Plugins
+{
+	public enum StatisticTag : byte
+	{
+		NONE = 0,
+		PURCHASE = 1,
+		QUEST_RANDOM_DROP = 2,
+		QUEST = 3,
+		DROP = 4,
+		LEVELUP = 5,
+		TUTORIAL = 6,
+		DAILY_BONUS = 7,
+		PROMO = 8,
+		FRIEND_REWARD = 9,
+		ACHIEVE = 10,
+		DEBUG = 11,
+		DIRECT_FOLLOW = 12,
+		VOTE_REQUEST = 13,
+		VOTE_FOLLOW = 14,
+		TOWN_NAMED = 15,
+		BUILD = 16,
+		REPAIR = 17,
+		BUILD_SPEEDUP = 18,
+		COMPLETE = 19,
+		RECIPE = 20,
+		RECIPE_SPEEDUP = 21,
+		DELIVERY_SPEEDUP = 22,
+		REFRESH = 23,
+		BUY = 24,
+		SELL = 25,
+		SLOTBUY = 26,
+		SALE = 27,
+		DESTROY = 28,
+		HIRE = 29,
+		ASK_HELP = 30,
+		FRIEND_GIFT = 31
+	}
+}

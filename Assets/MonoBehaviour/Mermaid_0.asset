@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Mermaid
+  m_EditorClassIdentifier:
+  id: 107
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 36c5e938b1fc17844bf5cd64e3b79a48, type: 2}
+  - {fileID: 11400000, guid: 1947baa4d436a7f41b3446498e329b6c, type: 2}
+  - {fileID: 11400000, guid: 43a66ed296430fe44b638801e3ba3025, type: 2}
+  category: 0
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityDaily, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1140944419095074, guid: 067232ed7ac65f34f95c798cd7a3bce8, type: 2}
+  shopPacks: []

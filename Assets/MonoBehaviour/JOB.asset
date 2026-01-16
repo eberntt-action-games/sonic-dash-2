@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef667ef2db4719bdb46ad24b5ba5b33b, type: 3}
+  m_Name: JOB
+  m_EditorClassIdentifier:
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  DefaultSettings: {fileID: 0}
+  DefaultSettings_values:
+  - {fileID: 11400000, guid: f9da4d5b42d41054c928791fe3530e48, type: 2}
+  - {fileID: 11400000, guid: 067c3c18327c49943bec32fc60034103, type: 2}
+  - {fileID: 11400000, guid: 404391ac96af4e6498338fc3360789f2, type: 2}
+  - {fileID: 11400000, guid: b57b66654cfedcf41b0c2a3522896ed0, type: 2}
+  - {fileID: 11400000, guid: e5c5202ecfb8a7e409003131b8bf337a, type: 2}
+  - {fileID: 11400000, guid: f12057c974cc13748914d52daf44eb9b, type: 2}
+  - {fileID: 11400000, guid: b40baf3c45a660b47aba4aaef03a118e, type: 2}
+  - {fileID: 11400000, guid: 0618be0580e8da6418356183e8ac861c, type: 2}
+  - {fileID: 11400000, guid: d159057eb32efad4e89083852b3c8d67, type: 2}
+  - {fileID: 11400000, guid: 2c2e3216d00fa4a4dbd59a96d32ae211, type: 2}
+  DefaultSettings_keys:
+  - Factory
+  - Plant
+  - None
+  - House
+  - Farm
+  - Administration
+  - Road
+  - SpechialFactory
+  - Clicker
+  - Animal

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac26ea2648e1ae9e6600b04ad464730c, type: 3}
+  m_Name: FLData_FilterValuesLocalData
+  m_EditorClassIdentifier:
+  IsNew: 0
+  Owner: {fileID: 11400000, guid: d28987ee101195140b36e916ba3ba910, type: 2}
+  Globals: {fileID: 11400000, guid: 0e801354bf999854bba2d6e7673644ef, type: 2}
+  ints: 00000000
+  strings: []
+  bools:
+  floats: []
+  objects:
+  - {fileID: 11400000, guid: 4b9429b6317d07746b71b7ed932e7afc, type: 2}
+  - {fileID: 11400000, guid: 6d5aeb6b7296c984597bda66373f5816, type: 2}
+  refs:
+  - Type: 0
+    Key: maxPopulation
+    Pos: 0
+  - Type: 3
+    Key: happyMob
+    Pos: 0
+  - Type: 3
+    Key: sadMob
+    Pos: 1
+  ValueNames: []

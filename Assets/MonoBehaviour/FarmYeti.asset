@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: FarmYeti
+  m_EditorClassIdentifier:
+  id: 106
+  icon: {fileID: 21300000, guid: 8553b120fff83f84da0111af89f738b4, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: af26a39a398fe984d87c76cc8d186f03, type: 2}
+  - {fileID: 11400000, guid: b40fb1264cf5c6d4a91b4de8e230ed27, type: 2}
+  - {fileID: 11400000, guid: 718cb1bf92f34434e9111a47b558a8fd, type: 2}
+  category: 10
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1551934890236456, guid: 3d9c1c8ee22eda0439c2ef96f2e19089, type: 2}
+  shopPacks:
+  - level: 16
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 300
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 26
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 300
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 2
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 42
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 300
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 3
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: PirateZone
+  m_EditorClassIdentifier:
+  id: 123
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: ef26a683cced2ab4f97bb9bfe2e4351e, type: 2}
+  - {fileID: 11400000, guid: 24d864ab5f7e226449a8e105d24d2d19, type: 2}
+  - {fileID: 11400000, guid: b64c31b12cd03f2468eb3c413448fff6, type: 2}
+  category: 0
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityPirateZone, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1598090095349249, guid: 0cfd873419520c042910a39bcd0fcccf, type: 2}
+  shopPacks: []

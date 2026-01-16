@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Administration
+  m_EditorClassIdentifier:
+  id: 115
+  icon: {fileID: 21300000, guid: c76faa86f09c9c643a3fd425ca08de60, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: aaf830a006b895e46ab6f675da947d67, type: 2}
+  - {fileID: 11400000, guid: 05e2c9933cd3972498ffe4ee498838ba, type: 2}
+  - {fileID: 11400000, guid: efcdc4b4857c6b04c90cdbef647ec1e0, type: 2}
+  - {fileID: 11400000, guid: 7922f49715b636247affa9a47513aa47, type: 2}
+  category: 1
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityAdministration, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1637910996794433, guid: f5a2e249745ca06429dc3470abcce8aa, type: 2}
+  shopPacks:
+  - level: 1
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice:
+    - data: {fileID: 11400000, guid: 11e58c57aebd09e47ad62274830672f2, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    price: 0
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

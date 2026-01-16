@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41011e87d9777786119aabbfd5a1ce98, type: 3}
+  m_Name: TutMermaid1
+  m_EditorClassIdentifier:
+  id: 94
+  icon: {fileID: 21300000, guid: 495b22ea281ed4e47a5c687f4d903253, type: 2}
+  owner: {fileID: 11400000, guid: b3ba2a870fa5e2f4bbf901da8ec214f3, type: 2}
+  isChanged: 1
+  settingsList: []
+  Category: 1
+  Title:
+    tag: TutMermaid1
+  Description:
+    tag: TutMermaidDesc1
+  GiverPrefab: {fileID: 1932329924874241, guid: 53f27aca13017114f95d23f57136024a, type: 2}
+  Level: 5
+  RequiredQuests: []
+  Reward:
+  - data: {fileID: 11400000, guid: a22729474911d17499e6e6ed6d0b4eb8, type: 2}
+    Count:
+      Value: -49
+      cnt1: 50
+  - data: {fileID: 11400000, guid: 674c0a0430f440348a5819c29ba9c2d6, type: 2}
+    Count:
+      Value: -92
+      cnt1: 95
+  UsePending: 0
+  LevelBinding: 0
+  holder: {fileID: 1954984667787200, guid: 7e739ec29c32f4c42937bd5c155b030c, type: 2}
+  order: {fileID: 114960239789266491, guid: 7e739ec29c32f4c42937bd5c155b030c, type: 2}

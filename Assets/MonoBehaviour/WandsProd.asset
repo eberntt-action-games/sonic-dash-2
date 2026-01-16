@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: WandsProd
+  m_EditorClassIdentifier:
+  id: 85
+  icon: {fileID: 21300000, guid: 6127b9bc4c22489439dbf61f5b54be0b, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 335f410d5a5845944b2406db7eb0f5d8, type: 2}
+  - {fileID: 11400000, guid: 7b1284c152c3b1847a4791e615115731, type: 2}
+  - {fileID: 11400000, guid: 361ce336fb1800f479ce22632d08ff80, type: 2}
+  - {fileID: 11400000, guid: 6e0a8826426f3ef47b75ec8d986d0f76, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1127159002577704, guid: 36ab70a13482a4d43a09aab646df7f81, type: 2}
+  shopPacks:
+  - level: 8
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 650
+    expOnBuild: 14
+    time: 28800
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 0
+    PopulationRequired: 0

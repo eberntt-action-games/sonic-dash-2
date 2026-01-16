@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: grot
+  m_EditorClassIdentifier:
+  id: 65
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: e1cdd229b49a33c45ae1a800f19dbe94, type: 2}
+  - {fileID: 11400000, guid: 8292d39fb0f32f245a8d3d0338364333, type: 2}
+  - {fileID: 11400000, guid: bccbfb7a4be032c439ea7f68be1ec9fb, type: 2}
+  category: 4
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityGrot, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 0}
+  shopPacks: []

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Unicorn
+  m_EditorClassIdentifier:
+  id: 103
+  icon: {fileID: 21300000, guid: ced44a995466e7841b979d6f2139ba32, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 5fe386b55ae6b56489f65206d83d7431, type: 2}
+  - {fileID: 11400000, guid: f9192937964c322418d8971ea587d16a, type: 2}
+  - {fileID: 11400000, guid: 7090c5de1932de541b6cea8332840542, type: 2}
+  - {fileID: 11400000, guid: 87f93b777f4e84c4eaac7e887780c420, type: 2}
+  category: 11
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1764352893392459, guid: 8a2938deafbfc13499d246f548679254, type: 2}
+  shopPacks:
+  - level: 10
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 500
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 5
+    Parent: {fileID: 11400000, guid: fe391939442f2e046ad354fd6225619f, type: 2}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 18
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 1400
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 10
+    Parent: {fileID: 11400000, guid: fe391939442f2e046ad354fd6225619f, type: 2}
+    minParentCount: 2
+    PopulationRequired: 0
+  - level: 32
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 2300
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: 15
+    Parent: {fileID: 11400000, guid: fe391939442f2e046ad354fd6225619f, type: 2}
+    minParentCount: 3
+    PopulationRequired: 0

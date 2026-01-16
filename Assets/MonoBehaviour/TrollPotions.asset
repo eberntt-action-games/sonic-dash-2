@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: TrollPotions
+  m_EditorClassIdentifier:
+  id: 81
+  icon: {fileID: 21300000, guid: 8984f8f8d40f4da49ac7c136011864cf, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 43a8ead383a094546a987d40ab6be60c, type: 2}
+  - {fileID: 11400000, guid: bf06af64efda5f745848d4e946dc996f, type: 2}
+  - {fileID: 11400000, guid: 0252e85cf457650458191f476c2107f4, type: 2}
+  - {fileID: 11400000, guid: b1cecd32114834a4c8031ba37b57b606, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1222154732920042, guid: 40ae16064763a794fa3f2f3d3402f8d2, type: 2}
+  shopPacks:
+  - level: 2
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 10
+    expOnBuild: 4
+    time: 10
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
+  - level: 49
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 118000
+    expOnBuild: 24
+    time: 129600
+    maxSelfCount: 2
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

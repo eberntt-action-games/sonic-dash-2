@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Dwarf_hostel
+  m_EditorClassIdentifier:
+  id: 116
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 0b6498c8e9f2dd6459f5aaf408f7c12c, type: 2}
+  - {fileID: 11400000, guid: 25f22e85dea3bab4381b09ad45407236, type: 2}
+  - {fileID: 11400000, guid: 35176cd07bc3ace40a8a7d93367fa92d, type: 2}
+  - {fileID: 11400000, guid: c13498b74df654e49a67d2d6f137a8c6, type: 2}
+  category: 1
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityDwarfProducer, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1507663862040089, guid: b08d344c374f6c7458d194698c11ed6c, type: 2}
+  shopPacks:
+  - level: 1
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice:
+    - data: {fileID: 11400000, guid: 11e58c57aebd09e47ad62274830672f2, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    - data: {fileID: 11400000, guid: c175d032d2e2f474c8e3d4036a15eb45, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    - data: {fileID: 11400000, guid: 0e59613cb7d564345a0db51eb498a60e, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    price: 0
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

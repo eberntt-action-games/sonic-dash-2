@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41011e87d9777786119aabbfd5a1ce98, type: 3}
+  m_Name: QDwarves
+  m_EditorClassIdentifier:
+  id: 109
+  icon: {fileID: 21300000, guid: b4c738551d9c79341b7b599e06fa3708, type: 2}
+  owner: {fileID: 11400000, guid: b3ba2a870fa5e2f4bbf901da8ec214f3, type: 2}
+  isChanged: 1
+  settingsList: []
+  Category: 3
+  Title:
+    tag: Dwarf_hostel
+  Description:
+    tag: QDwarves
+  GiverPrefab: {fileID: 1091193071655478, guid: ee13c89f0adc0e246986d44193a5a311, type: 2}
+  Level: 23
+  RequiredQuests: []
+  Reward:
+  - data: {fileID: 11400000, guid: eb31ba9e0fcda6e408753d4d152ff35b, type: 2}
+    Count:
+      Value: -83
+      cnt1: 88
+  - data: {fileID: 11400000, guid: 37e4344b201cdb448ab3379aa1bb6cac, type: 2}
+    Count:
+      Value: -43
+      cnt1: 46
+  UsePending: 1
+  LevelBinding: 0
+  holder: {fileID: 1085891650126020, guid: 110088c09a1c3074fa1a146d5b7a8be1, type: 2}
+  order: {fileID: 114665073228217943, guid: 110088c09a1c3074fa1a146d5b7a8be1, type: 2}

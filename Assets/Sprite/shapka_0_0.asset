@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: shapka_0
+  m_Rect:
+    serializedVersion: 2
+    x: 3466
+    y: 2532
+    width: 70.97325
+    height: 56.973248
+  m_Offset: {x: -4.9690027, y: -2.790901}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: 0.42998767, y: 0.45101383}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: e715fff381714d04fb65727ef9e0b3b4, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 18
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 8
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 070006000500040005000600010005000400030001000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 8
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 160
+      _typelessdata: 0f45cf3ec3a26e3e0000000000000000000000005726ca3ee68f83be0000000000000000000000000f45cf3e7b6768be0000000000000000000000009f07c53e2447a03e000000000000000000000000a466d7bd2447a03e0000000000000000000000009f0292bee68f83be0000000000000000000000000f409cbe1408d33d0000000000000000000000000f409cbef67b16be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 3466
+      y: 2532
+      width: 70.97325
+      height: 56.973248
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 3415.5176, y: 2443.6958}
+    settingsRaw: 65
+    uvTransform: {x: 100, y: 3496.5176, z: 100, w: 2557.6958}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 2
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      m_CurrentChannels: 0
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape:
+  - - {x: 0.39482376, y: 0.21304275}
+    - {x: 0.33482376, y: 0.26304275}
+    - {x: 0.19482376, y: 0.30304274}
+    - {x: 0.014823761, y: 0.30304274}
+    - {x: -0.22517623, y: 0.16304275}
+    - {x: -0.30517623, y: 0.053042755}
+    - {x: -0.30517623, y: -0.11695724}
+    - {x: -0.25517625, y: -0.17695723}
+    - {x: -0.16517624, y: -0.14695725}
+    - {x: 0.23482375, y: -0.16695724}
+    - {x: 0.28482375, y: -0.25695723}
+    - {x: 0.37482375, y: -0.25695723}
+    - {x: 0.39482376, y: -0.23695724}
+    - {x: 0.39482376, y: 0.023042755}
+    - {x: 0.38482374, y: 0.10304275}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: CutsceneMermaid
+  m_EditorClassIdentifier:
+  id: 119
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 804ee8e30199f384fb6802d9dc63ac17, type: 2}
+  - {fileID: 11400000, guid: cfbac100b027e334b876d00cf8baa6d9, type: 2}
+  - {fileID: 11400000, guid: 2d0cd7783dbdde54e90e6e126c9cc57b, type: 2}
+  category: 4
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityCutsceneMermaid, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1932329924874241, guid: 53f27aca13017114f95d23f57136024a, type: 2}
+  shopPacks: []

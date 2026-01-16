@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: HappyPirate
+  m_EditorClassIdentifier:
+  id: 122
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 00e4446d2a9439d4a95a49c7486aa3a9, type: 2}
+  - {fileID: 11400000, guid: 4db84c7e90d2849429053c23d35086e5, type: 2}
+  - {fileID: 11400000, guid: 56b446a79f3bdfb43a3d4ada7e3cd228, type: 2}
+  category: 4
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityPirate, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1400519720246348, guid: 4b5238a26f2ebce41aab978624e13608, type: 2}
+  shopPacks: []

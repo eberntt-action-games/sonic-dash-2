@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227c7c2b03271b51da74f0290a78442e, type: 3}
+  m_Name: oasis_potion
+  m_EditorClassIdentifier:
+  id: 307
+  icon: {fileID: 21300000, guid: 90c16d5866bb1754298e854d395832a9, type: 2}
+  owner: {fileID: 11400000, guid: 0da339ce04d834042916a96e7ba2eb6b, type: 2}
+  isChanged: 0
+  settingsList: []
+  Category: 4
+  BasicPrice: 284
+  ExpOnUse: 34
+  TagMask: 2
+  QuestRequired: {fileID: 0}
+  Weightless: 0
+  Level: 24
+  recipe:
+    Item:
+      data: {fileID: 11400000}
+      Count:
+        Value: 0
+        cnt1: 1
+    Components: []
+    Time: 0
+    Level: 24
+    useDefault: 0

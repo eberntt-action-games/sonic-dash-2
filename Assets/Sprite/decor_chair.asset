@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: decor_chair
+  m_Rect:
+    serializedVersion: 2
+    x: 382
+    y: 831
+    width: 109
+    height: 128
+  m_Offset: {x: 0, y: -0.21300507}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 48.87892
+  m_Pivot: {x: 0.5, y: 0.4983359}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 6d349d42af05c3c49a9204621db2864f, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 12
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 6
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 050004000100030001000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 6
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 120
+      _typelessdata: 52b88e3f0a99a73f000000000000000000000000a6fa243f0a99a7bf00000000000000000000000052b88e3f36af6bbf00000000000000000000000015811abf0a99a73f00000000000000000000000052b88ebf8f657b3d00000000000000000000000052b88ebf0a99a7bf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 382
+      y: 831
+      width: 109
+      height: 128
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 382, y: 831.213}
+    settingsRaw: 67
+    uvTransform: {x: 48.87892, y: 436.5, z: 48.87892, w: 895}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 2
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      m_CurrentChannels: 0
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape:
+  - - {x: 0.95133036, y: -0.8388074}
+    - {x: 0.86949545, y: -0.3682569}
+    - {x: 0.97178906, y: -0.20458716}
+    - {x: 1.0945413, y: 0.16366974}
+    - {x: 1.1150001, y: 0.30688074}
+    - {x: 1.1150001, y: 0.8797248}
+    - {x: 0.99224776, y: 1.1456882}
+    - {x: 0.8081193, y: 1.3093579}
+    - {x: 0.35802755, y: 1.3093579}
+    - {x: -0.030688075, y: 1.227523}
+    - {x: -0.25573397, y: 0.94110096}
+    - {x: -0.19435781, y: 0.22504589}
+    - {x: -0.5012386, y: 0.14321102}
+    - {x: -0.84903675, y: -0.06137615}
+    - {x: -0.84903675, y: -0.38871562}
+    - {x: -0.8081193, y: -0.63422024}
+    - {x: -0.74674314, y: -0.90018356}
+    - {x: -0.5216973, y: -0.9615597}
+    - {x: -0.1738991, y: -1.0024772}
+    - {x: -0.07160551, y: -1.0433946}
+    - {x: 0.030688075, y: -1.2684405}
+    - {x: 0.112522945, y: -1.3093579}
+    - {x: 0.25573397, y: -1.3093579}
+    - {x: 0.31711012, y: -1.2070643}
+    - {x: 0.6444496, y: -0.94110096}
+    - {x: 0.86949545, y: -1.084312}

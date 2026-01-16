@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: decor_fontain_hidra
+  m_EditorClassIdentifier:
+  id: 141
+  icon: {fileID: 21300000, guid: 170a9652859788b4f9f7df34aa61e398, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 14a59e69a515e1e4db2b22fef04c961e, type: 2}
+  category: 8
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1385575463480956, guid: d16a8c8a24c8a754aaba83b40b4615c7, type: 2}
+  shopPacks:
+  - level: 45
+    _itemType: {fileID: 11400000, guid: 674c0a0430f440348a5819c29ba9c2d6, type: 2}
+    FinalizePrice: []
+    price: 45
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

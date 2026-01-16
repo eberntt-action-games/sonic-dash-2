@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af66df71c450352d01e3e7f4ad589c4a, type: 3}
+  m_Name: roulette
+  m_EditorClassIdentifier:
+  id: 14
+  icon: {fileID: 21300000, guid: e07ff44dbd0ba984d8fb45e9c12dbbb7, type: 2}
+  owner: {fileID: 11400000, guid: 44c870f313bbc4b4f8236f91411ba154, type: 2}
+  isChanged: 1
+  settingsList: []
+  RequestList:
+    CheckItemLevels: 1
+    CheckProduceable: 0
+    SourceList:
+    - Weight: 5
+      MaxCount: 8
+      Arguments: []
+      WeightLeft: 0
+      WeightRight: 45
+      Items:
+      - Item: {fileID: 0}
+        TagMask: 16
+      - Item: {fileID: 0}
+        TagMask: 32
+      - Item: {fileID: 0}
+        TagMask: 64
+      - Item: {fileID: 0}
+        TagMask: 4096
+      - Item: {fileID: 0}
+        TagMask: 256
+      - Item: {fileID: 0}
+        TagMask: 2048
+      Size: 1
+      Visibility: 1
+    - Weight: 3
+      MaxCount: 1
+      Arguments:
+      - Key: MIN
+        Value: 1
+      - Key: MAX
+        Value: 2
+      - Key: MLT
+        Value: 100
+      - Key: LMLT
+        Value: 0.25
+      WeightLeft: 45
+      WeightRight: 48
+      Items:
+      - Item: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+        TagMask: 0
+      Size: 1
+      Visibility: 1
+    - Weight: 1
+      MaxCount: 1
+      Arguments:
+      - Key: MIN
+        Value: 4
+      - Key: MAX
+        Value: 9
+      WeightLeft: 48
+      WeightRight: 49
+      Items:
+      - Item: {fileID: 11400000, guid: 674c0a0430f440348a5819c29ba9c2d6, type: 2}
+        TagMask: 0
+      Size: 1
+      Visibility: 1
+  RewardList:
+    CheckItemLevels: 0
+    CheckProduceable: 0
+    SourceList: []
+  PremadeQuests: []
+  PremadeQuestMaxID: -1
+  Arguments:
+  - Key: POS
+    Value: 8
+  category: 6

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Observatory
+  m_EditorClassIdentifier:
+  id: 86
+  icon: {fileID: 21300000, guid: cd116d68f790af9479ac462fed067eaa, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: e444c36ab0993594798eea9d7da6b769, type: 2}
+  - {fileID: 11400000, guid: b7c19f3c875f4a944b612cd065feb72a, type: 2}
+  - {fileID: 11400000, guid: 2f54b17a28b1d3949921bce539a3a1bc, type: 2}
+  - {fileID: 11400000, guid: e8b273d26d2436c47bd36abffff0820e, type: 2}
+  category: 2
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1406509436324645, guid: 71d2a9d370437dd469dace94105b2a67, type: 2}
+  shopPacks:
+  - level: 9
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 730
+    expOnBuild: 14
+    time: 28800
+    maxSelfCount: 1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!300 &1
+RuntimeInitializeOnLoadManager:
+  m_ObjectHideFlags: 0
+  m_AssemblyNames:
+  - Assembly-CSharp-firstpass
+  - Assembly-CSharp
+  - UnityEditor.Advertisements
+  m_NamespaceNames:
+  - UnityEngine.Purchasing
+  - 
+  - Foranj.SDK
+  - UnityEditor.Advertisements
+  m_ClassInfos:
+  - m_AssemblyNameIndex: 0
+    m_NamespaceIndex: 0
+    m_ClassName: CodelessIAPStoreListener
+    m_NumOfMethods: 1
+    m_MethodIndex: 0
+    m_IsUnityClass: 0
+  - m_AssemblyNameIndex: 1
+    m_NamespaceIndex: 1
+    m_ClassName: ItemObject
+    m_NumOfMethods: 1
+    m_MethodIndex: 1
+    m_IsUnityClass: 0
+  - m_AssemblyNameIndex: 1
+    m_NamespaceIndex: 1
+    m_ClassName: AreaBubbleCreator
+    m_NumOfMethods: 1
+    m_MethodIndex: 2
+    m_IsUnityClass: 0
+  - m_AssemblyNameIndex: 1
+    m_NamespaceIndex: 2
+    m_ClassName: CustomerBubbleCreator
+    m_NumOfMethods: 1
+    m_MethodIndex: 3
+    m_IsUnityClass: 0
+  - m_AssemblyNameIndex: 1
+    m_NamespaceIndex: 1
+    m_ClassName: HouseBubbleCreator
+    m_NumOfMethods: 1
+    m_MethodIndex: 4
+    m_IsUnityClass: 0
+  - m_AssemblyNameIndex: 2
+    m_NamespaceIndex: 3
+    m_ClassName: UnityAdsEditor
+    m_NumOfMethods: 1
+    m_MethodIndex: 5
+    m_IsUnityClass: 0
+  m_ClassMethodInfos:
+  - m_ClassIndex: 0
+    m_MethodName: InitializeCodelessPurchasingOnLoad
+    m_OrderNumber: 0
+  - m_ClassIndex: 1
+    m_MethodName: InitSave
+    m_OrderNumber: 0
+  - m_ClassIndex: 2
+    m_MethodName: Init
+    m_OrderNumber: 0
+  - m_ClassIndex: 3
+    m_MethodName: Init
+    m_OrderNumber: 0
+  - m_ClassIndex: 4
+    m_MethodName: Init
+    m_OrderNumber: 0
+  - m_ClassIndex: 5
+    m_MethodName: EditorOnLoad
+    m_OrderNumber: 0
+  m_BeforeUnityMethodExecutionOrders: 05000000
+  m_AfterUnityMethodExecutionOrders: 00000000
+  m_BeforeMethodExecutionOrders:
+  m_AfterMethodExecutionOrders: 01000000020000000300000004000000
+  m_FullClassNames: []

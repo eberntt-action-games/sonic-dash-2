@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: verevka_0
+  m_Rect:
+    serializedVersion: 2
+    x: 2111
+    y: 2169
+    width: 162
+    height: 115
+  m_Offset: {x: 78.8058, y: -54.70476}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: 0.98645556, y: 0.024306405}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: e715fff381714d04fb65727ef9e0b3b4, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 24
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 10
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 090008000600070006000800020006000700040006000200000004000200030004000000050004000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 10
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 200
+      _typelessdata: b30bd6beb36a3a3e0000000000000000000000002449e0be61b21b3e000000000000000000000000b30bd6be1ff4f93d0000000000000000000000006153b7beb36a3a3e000000000000000000000000aebfb33c52fce4bc000000000000000000000000aebfb33c9a08a83d00000000000000000000000021e765bf52fce4bc000000000000000000000000af78bebf429f8f3f0000000000000000000000002a8dccbf429f8f3f0000000000000000000000002a8dccbf3286003f000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 2111
+      y: 2169
+      width: 162
+      height: 115
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 2111.806, y: 2085.2952}
+    settingsRaw: 65
+    uvTransform: {x: 100, y: 2270.806, z: 100, w: 2171.7952}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 2
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      m_CurrentChannels: 0
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape:
+  - - {x: -0.34805802, y: 0.07204765}
+    - {x: -0.748058, y: 0.17204764}
+    - {x: -0.958058, y: 0.27204764}
+    - {x: -1.1480579, y: 0.39204764}
+    - {x: -1.308058, y: 0.55204767}
+    - {x: -1.3980579, y: 0.68204767}
+    - {x: -1.468058, y: 0.84204763}
+    - {x: -1.5380579, y: 1.0920476}
+    - {x: -1.568058, y: 1.1220477}
+    - {x: -1.598058, y: 1.1120477}
+    - {x: -1.598058, y: 1.0420476}
+    - {x: -1.588058, y: 0.95204765}
+    - {x: -1.5280579, y: 0.7820476}
+    - {x: -1.418058, y: 0.57204765}
+    - {x: -1.208058, y: 0.35204765}
+    - {x: -1.008058, y: 0.21204765}
+    - {x: -0.788058, y: 0.10204765}
+    - {x: -0.518058, y: 0.022047652}
+    - {x: -0.338058, y: 0.002047653}
+    - {x: -0.22805801, y: -0.017952347}
+    - {x: -0.018058013, y: -0.017952347}
+    - {x: 0.011941986, y: 0.012047653}
+    - {x: 0.011941986, y: 0.022047652}
+    - {x: -0.018058013, y: 0.062047653}

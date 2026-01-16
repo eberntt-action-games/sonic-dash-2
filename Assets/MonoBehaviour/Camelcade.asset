@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af66df71c450352d01e3e7f4ad589c4a, type: 3}
+  m_Name: Camelcade
+  m_EditorClassIdentifier:
+  id: 15
+  icon: {fileID: 0}
+  owner: {fileID: 11400000, guid: 44c870f313bbc4b4f8236f91411ba154, type: 2}
+  isChanged: 1
+  settingsList: []
+  RequestList:
+    CheckItemLevels: 1
+    CheckProduceable: 0
+    SourceList:
+    - Weight: 1
+      MaxCount: 1
+      Arguments: []
+      WeightLeft: 0
+      WeightRight: 21
+      Items:
+      - Item: {fileID: 0}
+        TagMask: 1
+      - Item: {fileID: 0}
+        TagMask: 2
+      - Item: {fileID: 0}
+        TagMask: 4
+      - Item: {fileID: 0}
+        TagMask: 128
+      Size: 1
+      Visibility: 1
+  RewardList:
+    CheckItemLevels: 0
+    CheckProduceable: 0
+    SourceList:
+    - Weight: 1
+      MaxCount: 1
+      Arguments: []
+      WeightLeft: 0
+      WeightRight: 10
+      Items:
+      - Item: {fileID: 0}
+        TagMask: 16
+      - Item: {fileID: 0}
+        TagMask: 512
+      - Item: {fileID: 0}
+        TagMask: 4096
+      Size: 1
+      Visibility: 1
+  PremadeQuests:
+  - type: 4
+    questGiver: 0
+    tasks: []
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 339
+      itemCount: 1
+    IsSkipable: 1
+    IsBuyable: 1
+    OwnerID: 15
+    ID: 0
+    state: 3
+    levelNeeded: 14
+    previousQuests:
+    RequiredQuests: []
+  - type: 4
+    questGiver: 0
+    tasks: []
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 317
+      itemCount: 1
+    IsSkipable: 1
+    IsBuyable: 1
+    OwnerID: 15
+    ID: 1
+    state: 3
+    levelNeeded: 14
+    previousQuests:
+    RequiredQuests: []
+  - type: 4
+    questGiver: 0
+    tasks: []
+    rewards:
+    - type: 1
+      visibility: 0
+      itemID: 318
+      itemCount: 1
+    IsSkipable: 1
+    IsBuyable: 1
+    OwnerID: 15
+    ID: 2
+    state: 3
+    levelNeeded: 14
+    previousQuests:
+    RequiredQuests: []
+  PremadeQuestMaxID: 2
+  Arguments: []
+  category: 4

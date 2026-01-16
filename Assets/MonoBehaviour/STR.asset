@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b49cb3d3ba41e101e3ad20c601b929, type: 3}
+  m_Name: STR
+  m_EditorClassIdentifier:
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  DefaultSettings: {fileID: 0}
+  DefaultSettings_values:
+  - {fileID: 11400000, guid: 86182434d167cee458481ed3a09a5ebd, type: 2}
+  - {fileID: 11400000, guid: c367d25f5e1fd6a4ab9d55506e67afe5, type: 2}
+  - {fileID: 11400000, guid: aaa13cfbe5a52454aa9da731d79868d9, type: 2}
+  - {fileID: 11400000, guid: f6bc1a687dfafd64ebf76edee5222e5c, type: 2}
+  - {fileID: 11400000, guid: 3b82d3690483303429b60a582ec0960e, type: 2}
+  - {fileID: 11400000, guid: 24af127b0a4b97148b0afd82906cb973, type: 2}
+  - {fileID: 11400000, guid: 7e0a14e4aa56b0c4c895b65804e30fe3, type: 2}
+  - {fileID: 11400000, guid: f4930e6f58ab38745a434948e7c471a0, type: 2}
+  - {fileID: 11400000, guid: 11aacd53a0044e949a2875e434393cc9, type: 2}
+  - {fileID: 11400000, guid: e0f9a515f8850fc498744da6cdad5463, type: 2}
+  - {fileID: 11400000, guid: 66fb2f8f9ac831c499f19ea96c2a95a2, type: 2}
+  - {fileID: 11400000, guid: 6b84de757953dc741b49172aaf474bee, type: 2}
+  - {fileID: 11400000, guid: 098afbb498096df4281069baa7ad836e, type: 2}
+  DefaultSettings_keys:
+  - Customer
+  - House
+  - Garbage
+  - Farm
+  - Administration
+  - Fence
+  - Factory
+  - None
+  - Clicker
+  - Decoration
+  - Plant
+  - Yard
+  - Animal
+  Filters:
+  - {fileID: 11400000, guid: 1d5cccda5fe81814994b214d4b8deb8d, type: 2}
+  - {fileID: 11400000, guid: 077b496fd1fdcee4f93d53a958fa3150, type: 2}
+  - {fileID: 11400000, guid: 729a14f19a339394b9222a131f566391, type: 2}
+  - {fileID: 11400000, guid: d28987ee101195140b36e916ba3ba910, type: 2}
+  FilterNames:
+  - m_Text: 'By Type: EntityBase'
+    m_Image: {fileID: 0}
+    m_Tooltip: Lets you choose any class, inherited from type EntityBase
+  - m_Text: Database Entry
+    m_Image: {fileID: 0}
+    m_Tooltip: Filters by certain entry of database
+  - m_Text: By Generator Field
+    m_Image: {fileID: 0}
+    m_Tooltip: Allows to filter by any field of Generator database entry
+  - m_Text: Values
+    m_Image: {fileID: 0}
+    m_Tooltip: Allows to store values by names

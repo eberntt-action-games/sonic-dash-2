@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: Storage
+  m_EditorClassIdentifier:
+  id: 28
+  icon: {fileID: 21300000, guid: 31f00b0569d487b4d8c95ac69d92b0c7, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: bb393121b48a953409351a1248d0f9ea, type: 2}
+  - {fileID: 11400000, guid: 5a5aadabb5e2ec647b0f2779bdc93d37, type: 2}
+  - {fileID: 11400000, guid: 17e380c961f71a24fa3c5fb4aa11285f, type: 2}
+  category: 0
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityDefault, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1814083358878793, guid: a0fb236dd32b0ce4b9c49dcfac7aaeac, type: 2}
+  shopPacks: []

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41011e87d9777786119aabbfd5a1ce98, type: 3}
+  m_Name: QBook
+  m_EditorClassIdentifier:
+  id: 100
+  icon: {fileID: 21300000, guid: 8f237357a8be3a54d857ad7a56cf1abe, type: 2}
+  owner: {fileID: 11400000, guid: b3ba2a870fa5e2f4bbf901da8ec214f3, type: 2}
+  isChanged: 1
+  settingsList: []
+  Category: 3
+  Title:
+    tag: book
+  Description:
+    tag: QuestCompleteQuests
+  GiverPrefab: {fileID: 1507852156808075, guid: fb7c94003b7865a438cc1984723df557, type: 2}
+  Level: 13
+  RequiredQuests: []
+  Reward:
+  - data: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    Count:
+      Value: 236
+      cnt1: 14
+  - data: {fileID: 11400000, guid: 57387fa415d2f3242ac78f2932b9a9cc, type: 2}
+    Count:
+      Value: 14
+      cnt1: 36
+  UsePending: 1
+  LevelBinding: 0
+  holder: {fileID: 1225439540789628, guid: 4c1268133dc3cdf4c8a3307d89014cb6, type: 2}
+  order: {fileID: 114186771389873877, guid: 4c1268133dc3cdf4c8a3307d89014cb6, type: 2}

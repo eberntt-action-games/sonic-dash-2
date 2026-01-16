@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: live_bush
+  m_EditorClassIdentifier:
+  id: 96
+  icon: {fileID: 21300000, guid: 2a13e46725c028548aec076cea8a7c98, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 1255abd24f116974782e2adec7c9325c, type: 2}
+  - {fileID: 11400000, guid: d3742c7ab46945a41a432985e8d35d84, type: 2}
+  - {fileID: 11400000, guid: a698f13e8e0563c43b73700ecd055448, type: 2}
+  - {fileID: 11400000, guid: ce68de6b8f4c8954bab872b0c94b49ea, type: 2}
+  category: 12
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1548313083067687, guid: ad125f9e36a75f642bb56d4dc541177b, type: 2}
+  shopPacks:
+  - level: 15
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 160
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

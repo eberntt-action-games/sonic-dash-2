@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: House4
+  m_EditorClassIdentifier:
+  id: 112
+  icon: {fileID: 21300000, guid: 047ccecf709a9864db4daa8fd4684a7b, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 57819702778fbdc45b1783f4ba8a50af, type: 2}
+  - {fileID: 11400000, guid: 52003e1617d06cd46a15d3fe27b3fa11, type: 2}
+  - {fileID: 11400000, guid: 8adb2bb6a24791e41b92d9ddfccc7835, type: 2}
+  - {fileID: 11400000, guid: ad89a6b18923df64e8f1ebe1845e6ec1, type: 2}
+  category: 1
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName:
+  levelCount: 0
+  prefab: {fileID: 1932805536529662, guid: a036ce2216e1804428c532ac8a7608eb, type: 2}
+  shopPacks:
+  - level: 1
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice:
+    - data: {fileID: 11400000, guid: 11e58c57aebd09e47ad62274830672f2, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: c175d032d2e2f474c8e3d4036a15eb45, type: 2}
+      Count:
+        Value: 0
+        cnt1: 1
+    - data: {fileID: 11400000, guid: 0e59613cb7d564345a0db51eb498a60e, type: 2}
+      Count:
+        Value: 1
+        cnt1: 1
+    price: 0
+    expOnBuild: 0
+    time: 0
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0

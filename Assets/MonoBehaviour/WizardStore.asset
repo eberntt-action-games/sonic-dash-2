@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e69f6dc715f2a9f8da77405997e169, type: 3}
+  m_Name: WizardStore
+  m_EditorClassIdentifier:
+  id: 71
+  icon: {fileID: 21300000, guid: 79cab5d28debcd248972905584d07717, type: 2}
+  owner: {fileID: 11400000, guid: e3b36ffc82c4d2549b3d7f1f2aa3627e, type: 2}
+  isChanged: 0
+  settingsList:
+  - {fileID: 11400000, guid: 1532c8e0270c1254ea9dd4e65de9e1dd, type: 2}
+  - {fileID: 11400000, guid: ab6dc9e351d33004e98de499de97532f, type: 2}
+  - {fileID: 11400000, guid: 757378d4404b1024e8b43d467eb4d406, type: 2}
+  - {fileID: 11400000, guid: a5ce9089496e5064d89a4b80b0216a35, type: 2}
+  category: 9
+  IconGUI: {fileID: 0}
+  IndividualBehaviour:
+    typeName: EntityTrader, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  levelCount: 0
+  prefab: {fileID: 1285255554792403, guid: 0217956b49348c54bb58ff1e1aa4d87f, type: 2}
+  shopPacks:
+  - level: 1
+    _itemType: {fileID: 11400000, guid: e17588f20e109c14e889cb0fb9afdb81, type: 2}
+    FinalizePrice: []
+    price: 10
+    expOnBuild: 0
+    time: 10
+    maxSelfCount: -1
+    Parent: {fileID: 0}
+    minParentCount: 1
+    PopulationRequired: 0
